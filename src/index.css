@@ -75,6 +75,33 @@
   transform: none;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero > div {
+    translate: 0 calc(90px * var(--scroll, 0));
+    scale: calc(1 - 0.18 * var(--scroll, 0));
+    transform-origin: left center;
+    opacity: calc(1 - var(--scroll, 0));
+  }
+
+  .home-hero > .drift-a {
+    translate: calc(-18vw * var(--scroll, 0)) calc(180px * var(--scroll, 0));
+  }
+
+  .home-hero > .drift-b {
+    translate: calc(24vw * var(--scroll, 0)) calc(-120px * var(--scroll, 0));
+  }
+
+  .home section > * {
+    translate: 0 calc(100px * var(--entry, 0));
+    scale: calc(1 - 0.12 * var(--entry, 0));
+  }
+
+  .home-process mark {
+    display: inline-block;
+    translate: 0 calc(0.8em * var(--entry, 0));
+    opacity: calc(1 - var(--entry, 0));
+  }
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

@@ -41,7 +41,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <div className="relative pb-[72px] pt-14">
+    <div className="home-hero relative pb-[72px] pt-14">
       <div
         ref={ref}
         className="relative block w-fit max-w-full border-2 border-cobalt px-[.16em] py-[.1em] font-sans text-[clamp(36px,9.5vw,140px)] font-extrabold leading-[.95]"

@@ -6,7 +6,7 @@ export const SPOTIFY_PLAYLIST_ID = "2yd62PezGik9AxXZT6kCD3"; // the part after /
 export const socials = [
   ["Email", `mailto:${EMAIL}`],
   ["LinkedIn", "https://www.linkedin.com/in/suryarmdhn/"],
-  ["Instagram", "https://www.instagram.com/sryrrmdhn/"],
+  ["Instagram", "https://www.instagram.com/suryarpg_/"],
   ["Dribbble", "https://dribbble.com/suryarmdhn"],
 ];
 
